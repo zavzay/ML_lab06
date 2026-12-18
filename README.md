@@ -4,12 +4,12 @@
 > Порядок запуска
 1. Убедиться, что установлен Python 3.10 и старше
 2. Создать и запустить `venv` 
-```
+```bat
 python3 venv .venv
 .venv/scripts/activate
 ```
 3. Установить пакеты
-```
+```bat
 pip install -r requirements.txt
 ```
 4. Запустить блокноты по-очереди
