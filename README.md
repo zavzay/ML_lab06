@@ -4,13 +4,13 @@
 > Порядок запуска
 1. Убедиться, что установлен Python 3.10 и старше
 2. Создать и запустить `venv` 
-```ps1
+```bat
 python3 venv .venv
 .venv/scripts/activate
 ```
 3. Установить пакеты
-```ps1
-pip install requirements.txt
+```bat
+pip install -r requirements.txt
 ```
 4. Запустить блокноты по-очереди
    - `ЛР6_Заварзин_Вариант2_ИИ-б-25-6-о.ipynb`
