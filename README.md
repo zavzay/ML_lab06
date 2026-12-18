@@ -10,7 +10,7 @@ python3 venv .venv
 ```
 3. Установить пакеты
 ```
-pip install requirements.txt
+pip install -r requirements.txt
 ```
 4. Запустить блокноты по-очереди
    - `ЛР6_Заварзин_Вариант2_ИИ-б-25-6-о.ipynb`
